@@ -1,0 +1,35 @@
+import { Routes } from '@angular/router';
+import { Home } from './pages/home/home';
+import { About } from './pages/about/about';
+import { Cart } from './pages/cart/cart';
+import { Contact } from './pages/contact/contact';
+import { Credit } from './pages/credit/credit';
+import { Favorites } from './pages/favorites/favorites';
+import { Login } from './pages/login/login';
+import { Method } from './pages/method/method';
+import { Products } from './pages/products/products';
+import { Product } from './pages/product/product';
+import { Myproducts } from './pages/myproducts/myproducts';
+import { Profile } from './pages/profile/profile';
+import { Questions } from './pages/questions/questions';
+import { Receipt } from './pages/receipt/receipt';
+import { Settings } from './pages/settings/settings';
+
+export const routes: Routes = [
+  { path: '', component: Home },
+  { path: 'nosotros', component: About },
+  { path: 'carrito', component: Cart },
+  { path: 'contacto', component: Contact },
+  { path: 'credito', component: Credit },
+  { path: 'deseados', component: Favorites },
+  { path: 'login', component: Login },
+  { path: 'metodo', component: Method },
+  { path: 'productos', component: Products },
+  { path: 'producto', component: Product },
+  { path: 'misproductos', component: Myproducts },
+  { path: 'perfil', component: Profile },
+  { path: 'preguntasfrecuentes', component: Questions },
+  { path: 'factura', component: Receipt },
+  { path: 'configuración', component: Settings },
+  { path: '**', redirectTo: '' },
+];

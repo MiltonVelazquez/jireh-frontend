@@ -1,1 +1,75 @@
-<p>profile works!</p>
+<section class="principal">
+  <div class="lateralIzquierdo">
+    <app-menu-profile></app-menu-profile>
+  </div>
+  <div class="lateralDerecho">
+    <div class="header">
+      <a routerLink="">
+        <img src="assets/assets/flechaCarro.svg" />
+      </a>
+      <p class="titulo">Mi perfil</p>
+    </div>
+    <img class="linea" src="assets/assets/lineaHeader.svg" />
+    <div class="datos">
+      <div class="campos">
+        <input type="text" class="input1" placeholder="Nombre" />
+        <input type="text" class="input2" placeholder="Apellido" />
+        <input type="text" class="input3" placeholder="Correo electrónico" />
+        <input type="password" class="input4" placeholder="Contraseña" />
+        <input type="number" class="input5" placeholder="Numero de telefono" />
+      </div>
+      <div class="botones">
+        <button class="actualizar">Actualizar</button>
+        <button class="actualizar">Actualizar</button>
+        <button class="actualizar">Actualizar</button>
+        <button class="actualizar">Actualizar</button>
+        <button class="actualizar">Actualizar</button>
+      </div>
+    </div>
+    <img class="linea" src="assets/assets/lineaHeader.svg" />
+    <div class="ventas">
+      <cdk-accordion class="acordeon">
+        @for (item of items; track item; let index = $index) {
+          <cdk-accordion-item #accordionItem="cdkAccordionItem" class="item">
+            <button
+              class="item-header"
+              (click)="accordionItem.toggle()"
+              tabindex="0"
+              [attr.id]="'accordion-header-' + index"
+              [attr.aria-expanded]="accordionItem.expanded"
+              [attr.aria-controls]="'accordion-body-' + index"
+            >
+              <div class="header-info">
+                {{ item }}
+                <div>
+                  <p>ID Compra</p>
+                  <p>Fecha compra</p>
+                </div>
+              </div>
+              <div class="header-pago">
+                <p>Metodo de pago</p>
+                <p>Total pagado</p>
+              </div>
+              <span class="item-descripcion">
+                Click to {{ accordionItem.expanded ? 'close' : 'open' }}
+              </span>
+            </button>
+            @if (accordionItem.expanded) {
+              <div
+                class="item-body"
+                role="region"
+                [style.display]="accordionItem.expanded ? '' : 'none'"
+                [attr.id]="'accordion-body-' + index"
+                [attr.aria-labelledby]="'accordion-header-' + index"
+              >
+                Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Perferendis excepturi
+                incidunt ipsum deleniti labore, tempore non nam doloribus blanditiis veritatis illo
+                autem iure aliquid ullam rem tenetur deserunt velit culpa?
+              </div>
+            }
+          </cdk-accordion-item>
+        }
+      </cdk-accordion>
+    </div>
+  </div>
+</section>

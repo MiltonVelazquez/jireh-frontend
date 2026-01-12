@@ -1,7 +1,36 @@
-<footer>
-  <nav>
-    <a routerLink="/nosotros">Sobre nosotros</a>
-    <a routerLink="/preguntasfrecuentes">Preguntas frecuentes</a>
-    <a routerLink="/contacto">Contacto</a>
+<footer class="footer">
+  <nav class="contenedor">
+    <div class="conocenos">
+      <p class="titulo">Conocenos</p>
+      <div class="enlaces">
+        <a routerLink="/nosotros">Sobre nosotros</a>
+        <a routerLink="/preguntasfrecuentes">Preguntas frecuentes</a>
+        <a routerLink="/contacto">Contacto</a>
+      </div>
+    </div>
+
+    <img class="linea" src="assets/assets/linea_footer.svg" />
+
+    <div class="medios">
+      <p class="titulo">Medios de pago</p>
+      <div class="img">
+        <img class="mp" src="assets/img/mercadopago_footer.svg" alt="Mercado Pago" />
+        <img class="visa" src="assets/img/visa_footer.svg" alt="Visa" />
+        <img class="mc" src="assets/img/mastercard_footer.svg" alt="Mastercard" />
+      </div>
+    </div>
+
+    <img class="linea" src="assets/assets/linea_footer.svg" />
+
+    <div class="ofertas">
+      <p class="titulo">Enterate de nuestras ofertas</p>
+      <div class="registro">
+        <input placeholder="Ingresa tu correo" />
+        <button>
+          <img src="assets/assets/send_footer.svg" />
+          Registrar
+        </button>
+      </div>
+    </div>
   </nav>
 </footer>

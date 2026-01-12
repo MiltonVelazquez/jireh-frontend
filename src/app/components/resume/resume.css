@@ -1,0 +1,34 @@
+.resumen {
+  background-color: #F0F0F0;
+  width: 19.62rem;
+  height: 24.81rem;
+  padding: 0.938rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0.8rem;
+  ;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.tituloR {
+  font-size: 1.25rem;
+}
+
+p {
+  font-weight: 500;
+}
+
+.imgR {
+  margin-top: auto;
+  margin-bottom: 1rem;
+}
+
+.imgP {
+  margin-right: 1rem;
+}
+

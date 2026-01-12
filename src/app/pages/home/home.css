@@ -1,0 +1,63 @@
+.body {
+  padding: 0.625rem 2.563rem
+}
+
+.promociones {
+  background-color: #F0F0F0;
+  text-align: center;
+}
+
+.carrusel {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.tituloP {
+  padding-top: 1.25rem;
+  color: #8A50AD;
+  font-size: 1.25rem;
+  font-weight: 900;
+}
+
+.titulo {
+  color: #8A50AD;
+  font-size: 0.98rem;
+  font-weight: 900;
+  margin: 0;
+  padding-top: 0.80rem;
+}
+
+button {
+  background: none;
+  border: none;
+}
+
+.items {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.novedades {
+  width: 100%;
+}
+
+.linea {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.categoria {
+  border: 1px solid #E58AB9;
+  border-radius: 12px;
+}
+
+.categorias {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 19rem;
+}

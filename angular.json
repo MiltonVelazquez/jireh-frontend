@@ -17,7 +17,10 @@
             "polyfills": ["zone.js"],
             "tsConfig": "tsconfig.app.json",
             "assets": ["src/favicon.ico", "src/assets"],
-            "styles": ["src/styles.css"]
+            "styles": [
+              "src/custom-theme.scss",
+              "src/global_styles.css"
+            ]
           },
           "configurations": {
             "production": {
@@ -45,6 +48,11 @@
         },
         "serve": {
           "builder": "@angular/build:dev-server",
+          "options": {
+            "host": "0.0.0.0",
+            "port": 5000,
+            "allowedHosts": true
+          },
           "configurations": {
             "production": {
               "buildTarget": "jireh:build:production"
@@ -64,10 +72,13 @@
             "polyfills": ["zone.js", "zone.js/testing"],
             "tsConfig": "tsconfig.spec.json",
             "assets": ["src/favicon.ico", "src/assets"],
-            "styles": ["src/styles.css"]
+            "styles": ["src/global_styles.css"]
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }

@@ -5,7 +5,6 @@ import { Cart } from './pages/cart/cart';
 import { Contact } from './pages/contact/contact';
 import { Credit } from './pages/credit/credit';
 import { Favorites } from './pages/favorites/favorites';
-import { Login } from './pages/login/login';
 import { Method } from './pages/method/method';
 import { Products } from './pages/products/products';
 import { Product } from './pages/product/product';
@@ -22,7 +21,6 @@ export const routes: Routes = [
   { path: 'contacto', component: Contact },
   { path: 'credito', component: Credit },
   { path: 'deseados', component: Favorites },
-  { path: 'login', component: Login },
   { path: 'metodo', component: Method },
   { path: 'productos', component: Products },
   { path: 'producto', component: Product },
@@ -30,6 +28,6 @@ export const routes: Routes = [
   { path: 'perfil', component: Profile },
   { path: 'preguntasfrecuentes', component: Questions },
   { path: 'factura', component: Receipt },
-  { path: 'configuración', component: Settings },
+  { path: 'configuracion', component: Settings },
   { path: '**', redirectTo: '' },
 ];

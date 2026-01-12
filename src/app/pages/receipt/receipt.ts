@@ -1,8 +1,10 @@
 import { Component } from '@angular/core';
+import { RouterModule } from '@angular/router';
+import { Resume } from '../../components/resume/resume';
 
 @Component({
   selector: 'app-receipt',
-  imports: [],
+  imports: [RouterModule, Resume],
   templateUrl: './receipt.html',
   styleUrl: './receipt.css'
 })

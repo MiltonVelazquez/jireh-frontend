@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
+import { Product } from '../../components/product/product';
 
 @Component({
   selector: 'app-home',
-  imports: [],
+  imports: [Product],
   templateUrl: './home.html',
   styleUrl: './home.css'
 })

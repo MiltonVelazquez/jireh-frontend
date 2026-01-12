@@ -1,0 +1,97 @@
+.header {
+  display: flex;
+  align-items: center;
+}
+
+.linea {
+  width: 100%;
+}
+
+.titulo {
+  font-size: 1.25rem;
+  color: #8A50AD;
+  font-weight: 900;
+  padding-left: 0.300rem;
+}
+
+.principal {
+  display: flex;
+  width: 100%;
+}
+
+.lateralDerecho {
+  margin-top: 1.25rem;
+  margin-right: 41px;
+}
+
+.lateralDerecho p {
+  margin: 0;
+}
+
+
+.item {
+  display: flex;
+  flex-direction: column;
+  /* apila verticalmente */
+  align-items: center;
+  /* centra horizontalmente */
+  padding: 8px;
+  /* poco espacio interno */
+  border: 2px solid #E58AB9;
+  border-radius: 12px;
+  width: 120px;
+  /* ajusta al tamaño deseado */
+  gap: 4px;
+  /* mínimo espacio entre elementos */
+  margin-top: 1rem;
+}
+
+.img-container {
+  position: relative;
+  width: 60px;
+  height: 60px;
+}
+
+.img-container img {
+  width: 100%;
+  height: 100%;
+}
+
+.add {
+  position: absolute;
+  top: -8px;
+  right: -32px;
+  width: 20px;
+  height: 20px;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+}
+
+.add img {
+  width: 18px;
+  height: 18px;
+}
+
+p {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.line {
+  width: 80%;
+  border: 0;
+  border-top: 1px solid #E58AB9;
+  margin: 2px 0;
+}
+
+.items{
+  display: flex;
+  gap: 0.5rem;
+}

@@ -1,1 +1,40 @@
-AAAAAAAAAAAA
+<body class="contenedor">
+  <div class="header">
+    <a routerLink="">
+      <img src="assets/assets/flechaCarro.svg" />
+    </a>
+    <p class="titulo">Mi carrito</p>
+  </div>
+  <img class="linea" src="assets/assets/lineaHeader.svg" />
+  <div class="carrito">
+    <div class="productos">
+      <div class="boton">
+        <button class="vaciar">
+          <img src="assets/assets/trashCart.svg" />
+          <p>Vaciar</p>
+        </button>
+      </div>
+      <app-product-cart></app-product-cart>
+      <app-product-cart></app-product-cart>
+      <app-product-cart></app-product-cart>
+    </div>
+    <div class="resumen">
+      <p class="tituloR">Resumen</p>
+      <div class="productosR">
+        <p>Producto 1</p>
+        <p>#$$$</p>
+      </div>
+        <img class="imgR" src="assets/assets/lineResume.svg" />
+      <div class="abajo">
+        <div class="total">
+          <p class="textoT">Total</p>
+          <p class="valorT">#$$$</p>
+        </div>
+        <div class="botones">
+          <button class="compra" routerLink="/metodo">Iniciar compra</button>
+          <button class="vermas">Ver más productos</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>

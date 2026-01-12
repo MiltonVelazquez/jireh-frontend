@@ -1,1 +1,37 @@
-<p>method works!</p>
+<section class="contenedor">
+  <div class="header">
+    <a routerLink="/carrito">
+      <img src="assets/assets/flechaCarro.svg" />
+    </a>
+    <p class="titulo">Metodo de pago</p>
+  </div>
+  <img class="linea" src="assets/assets/lineaHeader.svg" />
+  <div class="metodo">
+    <div class="seleccionar">
+      <div class="content">
+        <button class="botonSelector" routerLink="/factura">
+          <div class="cabezera">
+            <img src="assets/img/mpMetodo.svg" />
+            <div class="info">
+              <a class="vercuotas">Ver cuotas</a>
+              <p>Podrás combinar dos tarjetas de credito</p>
+            </div>
+          </div>
+          <img src="assets/img/flechaMetodo.svg" />
+        </button>
+        <img class="imgP" src="assets/assets/lineCart.svg" />
+        <button class="botonSelector" routerLink="/credito">
+          <div class="cabezera">
+            <img class="fotoCredito" src="assets/img/creditoMetodo.svg" />
+            <div class="info">
+              <a class="vercuotas">Ver cuotas</a>
+              <p>Hasta 12 cuotas fijas</p>
+            </div>
+          </div>
+          <img src="assets/img/flechaMetodo.svg" />
+        </button>
+      </div>
+    </div>
+    <app-resume></app-resume>
+  </div>
+</section>

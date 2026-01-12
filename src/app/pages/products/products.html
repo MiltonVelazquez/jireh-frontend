@@ -1,1 +1,117 @@
-<p>products works!</p>
+<section class="contenedor">
+  <div class="header">
+    <a routerLink="">
+      <img src="assets/assets/flechaCarro.svg" />
+    </a>
+    <p class="titulo">Productos</p>
+  </div>
+  <img class="linea" src="assets/assets/lineaHeader.svg" />
+  <div class="contenido">
+    <div class="filtros">
+      <cdk-accordion class="example-accordion">
+        <cdk-accordion-item #accordionItemPadre="cdkAccordionItem" class="example-accordion-item">
+          <button
+            class="example-accordion-item-header"
+            (click)="accordionItemPadre.toggle()"
+            tabindex="0"
+            [attr.id]="'accordion-header-1'"
+            [attr.aria-expanded]="accordionItemPadre.expanded"
+            [attr.aria-controls]="'accordion-body-1'"
+          >
+            <img src="assets/img/filter.svg" />
+            <p>Filtrar por categoria</p>
+            <span class="example-accordion-item-description">
+              @if (accordionItemPadre.expanded) {
+                <img src="assets/img/upFilter.svg" alt="Cerrar" />
+              } @else {
+                <img src="assets/img/downFilter.svg" alt="Abrir" />
+              }
+            </span>
+          </button>
+          @if (accordionItemPadre.expanded) {
+            <div
+              class="example-accordion-item-body"
+              role="region"
+              [style.display]="accordionItemPadre.expanded ? '' : 'none'"
+              [attr.id]="'accordion-body-1'"
+              [attr.aria-labelledby]="'accordion-header-1'"
+            >
+              <cdk-accordion class="example-accordion">
+                @for (item of items; track item; let index = $index) {
+                  <cdk-accordion-item
+                    #accordionItemHijo="cdkAccordionItem"
+                    class="example-accordion-item"
+                  >
+                    <button
+                      class="example-accordion-item-header"
+                      (click)="accordionItemHijo.toggle()"
+                      tabindex="0"
+                      [attr.id]="'accordion-header-' + index"
+                      [attr.aria-expanded]="accordionItemHijo.expanded"
+                      [attr.aria-controls]="'accordion-body-' + index"
+                    >
+                      {{ item }}
+                      <span class="example-accordion-item-description">
+                        @if (accordionItemHijo.expanded) {
+                          <img src="assets/img/upFilter.svg" alt="Cerrar" />
+                        } @else {
+                          <img src="assets/img/downFilter.svg" alt="Abrir" />
+                        }
+                      </span>
+                    </button>
+                    @if (accordionItemHijo.expanded) {
+                      <div
+                        class="example-accordion-item-body"
+                        role="region"
+                        [style.display]="accordionItemHijo.expanded ? '' : 'none'"
+                        [attr.id]="'accordion-body-' + index"
+                        [attr.aria-labelledby]="'accordion-header-' + index"
+                      >
+                        @for (cat of categorias[item]; track cat) {
+                          <p>
+                            <input type="checkbox" />
+                            {{ cat }}
+                          </p>
+                        }
+                      </div>
+                    }
+                  </cdk-accordion-item>
+                }
+              </cdk-accordion>
+            </div>
+          }
+        </cdk-accordion-item>
+      </cdk-accordion>
+      <img src="assets/img/lineFilter.svg" />
+      <div class="precioFiltro">
+        <p>
+          <img src="assets/img/priceFilter.svg" />
+          Filtrar por precio
+        </p>
+        <div class="precio">
+          <input type="number" placeholder="$ Minimo" />
+          <p>-</p>
+          <input type="number" placeholder="$ Maximo" />
+        </div>
+      </div>
+    </div>
+    <img src="assets/img/lineProducts.svg" />
+    <div class="productos">
+      <div class="items">
+        <div class="item">
+          <div class="img-container">
+            <img src="assets/assets/exampleHome2.svg" alt="Imagen" />
+            <button class="add">
+              <img src="assets/assets/addHome.svg" alt="Agregar" />
+            </button>
+          </div>
+          <p class="nombre">Nombre</p>
+          <hr class="line" />
+          <p class="tipo">Tipo</p>
+          <hr class="line" />
+          <p class="precio">Precio</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

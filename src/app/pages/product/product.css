@@ -1,0 +1,190 @@
+article {
+  padding: 2.563rem 1.625rem;
+}
+
+.producto {
+  background-color: #F0F0F0;
+  display: flex;
+  justify-content: space-between;
+  padding-right: 4rem;
+  padding-left: 2.813rem;
+  align-items: center;
+}
+
+.imageP {
+  padding-right: 3.375rem;
+}
+
+.categoria {
+  display: flex;
+  justify-content: space-between;
+}
+
+p {
+  margin: 0;
+}
+
+.line {
+  margin-bottom: 0.313rem;
+  width: 100%;
+  height: 1;
+}
+
+.calificacion {
+  background-color: #F0F0F0;
+  margin-right: 4rem;
+  width: fit-content;
+  margin-top: 0.75rem;
+  padding: 0.625rem 1.563rem;
+
+}
+
+.stars {
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.nombreC {
+  font-size: 1.563rem;
+  font-weight: 500;
+}
+
+.puntaje {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-top: 0.3rem;
+  margin-left: 0.563rem;
+}
+
+.cabezera {
+  display: flex;
+  justify-content: space-between;
+}
+
+.total div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+}
+
+.calificaciones {
+  display: flex;
+  justify-content: space-between;
+  padding-right: 3rem;
+  margin-top: 1rem;
+}
+
+.totalC {
+  width: 20%;
+}
+
+.lineStars {
+  width: 100%;
+  height: 5;
+}
+
+.boton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 0.75rem;
+}
+
+.vermas {
+  width: 80%;
+  height: 2.563rem;
+  background-color: #E58AB9;
+  border: none;
+  border-radius: 0.813rem;
+}
+
+.vermas:active {
+  background-color: #d784af;
+}
+
+.content {
+  margin-top: 0.313rem;
+}
+
+.titulo1 {
+  font-weight: 900;
+  font-size: 0.938rem;
+  color: #8A50AD;
+  margin-top: ;
+}
+
+
+.item {
+  display: flex;
+  flex-direction: column;
+  /* apila verticalmente */
+  align-items: center;
+  /* centra horizontalmente */
+  padding: 8px;
+  /* poco espacio interno */
+  border: 2px solid #E58AB9;
+  border-radius: 12px;
+  width: 120px;
+  /* ajusta al tamaño deseado */
+  gap: 4px;
+  /* mínimo espacio entre elementos */
+  font-family: 'MiFuente', sans-serif;
+}
+
+.img-container {
+  position: relative;
+  width: 60px;
+  height: 60px;
+}
+
+.img-container img {
+  width: 100%;
+  height: 100%;
+}
+
+.add {
+  position: absolute;
+  top: -8px;
+  right: -32px;
+  width: 20px;
+  height: 20px;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+}
+
+.add img {
+  width: 18px;
+  height: 18px;
+}
+
+.nombre,
+.tipo,
+.precio {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.lineP {
+  width: 80%;
+  border: 0;
+  border-top: 1px solid #E58AB9;
+  margin: 2px 0;
+}
+
+.items {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.125rem 4.313rem;
+}

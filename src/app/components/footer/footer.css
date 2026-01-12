@@ -1,0 +1,83 @@
+.footer {
+  background-color: #a0ecd0;
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+.footer * {
+  box-sizing: border-box;
+}
+.contenedor {
+  display: flex;
+  padding: 1.8rem 2.5rem;
+  justify-content: space-between;
+}
+
+.mp {
+  width: 80;
+  height: 80px;
+}
+
+.visa {
+  width: 80px;
+  height: 80px;
+}
+
+.mc {
+  width: 80px;
+  height: 80px;
+}
+
+.img {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.registro {
+  display: flex;
+  gap: 1.25rem;
+}
+
+button {
+  display: flex;
+}
+
+.enlaces {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem
+}
+
+.titulo {
+  color: #8A50AD;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.medios {
+  display: flex;
+  flex-direction: column;
+  /* apila verticalmente */
+  align-items: flex-start;
+  /* todo a la izquierda */
+  gap: 10px;
+  /* espacio entre título y logos */
+}
+
+input {
+  border-radius: 0.813rem;
+  border: none;
+  outline: none;
+  padding: 4px 4px;
+}
+
+button {
+  border-radius: 0.813rem;
+  border: none;
+  outline: none;
+  align-items: center;
+}

@@ -1,0 +1,60 @@
+.contenedor {
+  display: flex;
+  flex-direction: center;
+  justify-content: center;
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+input {
+  margin: 0.5rem;
+  border: none;
+  border-bottom: 0.5px solid #E58AB9;
+  background: none;
+
+}
+
+input::placeholder {
+  color: #312f2f;
+}
+
+input:focus {
+  outline: none;
+}
+
+.input4::-webkit-outer-spin-button,
+.input4::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.registrarme {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-right: 3.313rem;
+}
+
+.login {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 3.313rem;
+}
+
+.cerrar {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 1rem;
+  padding-right: 1rem;
+}
+
+.botonForm{
+  background-color: #E58AB9;
+  border: none;
+  font-size: 0.8rem;
+  font-weight: 100;
+  border-radius: 1rem;
+  padding: 0.5rem 1.875rem;
+  margin-top: 0.625rem;
+}

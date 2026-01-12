@@ -1,0 +1,179 @@
+.contenedor {
+  padding: 1.8rem 2.5rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+}
+
+.linea {
+  width: 100%;
+}
+
+.titulo {
+  font-size: 1.25rem;
+  color: #8A50AD;
+  font-weight: 900;
+  padding-left: 0.300rem;
+}
+
+
+.resumen {
+  background-color: #F0F0F0;
+  width: 19.62rem;
+  height: 24.81rem;
+  padding: 0.938rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0.8rem;
+  ;
+}
+
+.productosR {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.37rem;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+}
+
+.tituloR {
+  font-size: 1.25rem;
+}
+
+.imgP {
+  margin-right: 1rem;
+}
+
+p {
+  font-weight: 500;
+}
+
+.imgR {
+  margin-top: auto;
+  margin-bottom: 1rem;
+}
+
+
+.cabezeraProducto {
+  display: flex;
+}
+
+
+.siguiente:active {
+  background-color: #d784af;
+  transform: scale(0.98);
+}
+
+
+.siguiente {
+  background-color: #E58AB9;
+  border: none;
+  width: 12.313rem;
+  height: 2.188rem;
+  border-radius: 0.813rem;
+  font-size: 1rem;
+  font-weight: 500;
+
+}
+
+.abajo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.factura {
+  width: 70%;
+  height: 70%;
+  margin-right: 2.188rem;
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+  border-radius: 0.8rem;
+  background-color: #F0F0F0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contenido {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 3rem;
+}
+
+.factura {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 30px 27px;
+}
+
+.imgP {
+  display: block;
+  /* hace que la imagen sea un bloque */
+  margin: 0 auto;
+  width: 90%;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+p{
+  font-weight: 300;
+}
+
+.negrita{
+  font-weight: 600;
+}
+
+.dato{
+  display: flex;
+  gap: 1rem;
+  
+}
+
+.tituloD{
+  font-weight: 600;
+font-size: 1.25rem;
+}
+
+.imgD{
+  height: 33px;
+  margin-top: 0.7rem;
+}
+
+input[type="checkbox"]{
+  accent-color: #6750A4;
+  width: 18px;
+  height: 18px;
+  margin-right: 0.5rem;
+}
+
+.check{
+  display: flex;
+  align-items: center;
+}
+
+a{
+  color: #8A50AD;
+  margin-left: 0.3rem;
+}
+
+.lateral{
+  display: flex;
+  flex-direction: column; /* Apila los elementos verticalmente */
+  align-items: center;   /* Centra los elementos horizontalmente */
+
+  /* Opcional: añade espacio entre el resumen y el botón */
+  gap: 20px;
+}

@@ -1,0 +1,161 @@
+.contenedor {
+  padding: 1.8rem 2.5rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+}
+
+.linea {
+  width: 100%;
+}
+
+.titulo {
+  font-size: 1.25rem;
+  color: #8A50AD;
+  font-weight: 900;
+  padding-left: 0.300rem;
+}
+
+
+.resumen {
+  background-color: #F0F0F0;
+  width: 19.62rem;
+  height: 24.81rem;
+  padding: 0.938rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0.8rem;
+  ;
+}
+
+.productosR {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.37rem;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+}
+
+.tituloR {
+  font-size: 1.25rem;
+}
+
+.imgP {
+  margin-right: 1rem;
+}
+
+p {
+  font-weight: 500;
+}
+
+.imgR {
+  margin-top: auto;
+  margin-bottom: 1rem;
+}
+
+
+.cabezeraProducto {
+  display: flex;
+}
+
+.body {
+  width: 70%;
+  height: 70%;
+  margin-right: 2.188rem;
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+  border-radius: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.tarjeta{
+  background-color: #F0F0F0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.credito {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 3rem;
+}
+
+.input1::-webkit-outer-spin-button,
+.input4::-webkit-outer-spin-button,
+.input1::-webkit-inner-spin-button,
+.input4::-webkit-inner-spin-button{
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.campos{
+  display: flex;
+  flex-direction: column;
+}
+
+.imagenTarjeta{
+  margin: 2rem
+}
+
+input{
+  margin: 0.5rem;
+  border: none;
+  border-bottom: 0.5px solid #E58AB9;
+  background: none;
+  margin-right: 2rem;
+
+}
+
+input::placeholder{
+  color: #312f2f; 
+}
+
+input:focus{
+  outline: none;
+}
+
+.input3{
+  width: 18ch;
+}
+
+.input4{
+  width: 4ch;
+}
+
+button{
+  margin: 1rem;
+  margin-left: 75%;
+  margin-bottom: 0;
+  border: none;
+  width: 12.313rem;
+  height: 2.188rem;
+  border-radius: 0.813rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.siguiente{
+  background-color: #E58AB9;
+}
+
+.siguiente:active{
+  background-color: #d784af;
+  transform: scale(0.98);
+}
+
+.anterior:active {
+  background-color: #e3e3e3;
+  transform: scale(0.98);
+}
+
+.anterior{
+  border: 0.063rem solid #E58AB9;
+}

@@ -1,1 +1,30 @@
-<p>settings works!</p>
+<section class="principal">
+  <div class="lateralIzquierdo">
+    <app-menu-profile></app-menu-profile>
+  </div>
+  <div class="lateralDerecho">
+    <div class="header">
+      <a routerLink="">
+        <img src="assets/assets/flechaCarro.svg" />
+      </a>
+      <p class="titulo">Mi perfil</p>
+    </div>
+    <img class="linea" src="assets/assets/lineaHeader.svg" />
+    <div class="datos">
+      <div class="campos">
+        <select name="idioma" id="idioma">
+          <option value="español">Español</option>
+          <option value="ingles">Inglés</option>
+        </select>
+        <select name="notificacion" id="notificacion">
+          <option value="activar">Activar notificaciones</option>
+          <option value="desactivar">Desactivar notificaciones</option>
+        </select>
+      </div>
+      <div class="botones">
+        <input type="submit" class="actualizar" value="Actualizar" />
+        <input type="submit" class="actualizar" value="Actualizar" />
+      </div>
+    </div>
+  </div>
+</section>

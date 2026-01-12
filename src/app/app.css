@@ -1,0 +1,30 @@
+html,
+body {
+  height: 100%;
+  /* ocupar toda la altura de la ventana */
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  /* altura mínima toda la ventana */
+}
+
+main {
+  flex: 1;
+  /* ocupa el espacio disponible */
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  /* altura mínima toda la pantalla */
+}
+
+.content {
+  flex: 1;
+  /* ocupa todo el espacio disponible entre header y footer */
+}

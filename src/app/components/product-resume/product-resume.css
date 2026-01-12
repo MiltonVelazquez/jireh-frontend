@@ -1,0 +1,13 @@
+.productosR {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.37rem;
+}
+
+.cabezeraProducto {
+  display: flex;
+}
+
+.imgP {
+  margin-right: 1rem;
+}

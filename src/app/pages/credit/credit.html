@@ -1,1 +1,25 @@
-<p>credit works!</p>
+<section class="contenedor">
+  <div class="header">
+    <a routerLink="/metodo">
+      <img src="assets/assets/flechaCarro.svg" />
+    </a>
+    <p class="titulo">Tarjeta de credito</p>
+  </div>
+  <img class="linea" src="assets/assets/lineaHeader.svg" />
+  <div class="credito">
+    <div class="body">
+      <div class="tarjeta">
+        <div class="campos">
+          <input type="number" class="input1" placeholder="Número de tarjeta" />
+          <input type="text" class="input2" placeholder="Nombre y apellido del titular" />
+          <input type="datetime" class="input3" placeholder="Fecha de vencimiento" />
+          <input type="number" class="input4" placeholder="CVV" />
+        </div>
+        <img class="imagenTarjeta" src="assets/assets/tarjetaCredito.svg" />
+      </div>
+      <button class="siguiente" routerLink="/factura">Siguiente</button>
+      <button class="anterior" routerLink="/metodo">Anterior</button>
+    </div>
+    <app-resume></app-resume>
+  </div>
+</section>

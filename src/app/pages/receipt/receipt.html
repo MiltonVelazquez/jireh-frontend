@@ -1,1 +1,47 @@
-<p>receipt works!</p>
+<section class="contenedor">
+  <div class="header">
+    <a routerLink="/credito">
+      <img src="assets/assets/flechaCarro.svg" />
+    </a>
+    <p class="titulo">Factura</p>
+  </div>
+  <img class="linea" src="assets/assets/lineaHeader.svg" />
+  <div class="contenido">
+    <div class="factura">
+      <div class="dato">
+        <img class="imgD" src="assets/img/metodoPago.svg"/> 
+        <div>
+          <p class="tituloD">Pago</p>
+          <p>Metodo elegido: <strong class="negrita">transferencia bancaria</strong></p>
+          <p>Valor a abonar: <strong class="negrita">#$$$</strong></p>
+          <p>Cuotas: <strong class="negrita">X de #$$$</strong></p>
+        </div>
+      </div>
+      <img src="assets/assets/lineCart.svg" class="imgP"/>
+      <div class="dato">
+        <img class="imgD" src="assets/img/facturaPago.svg"/>
+        <div>
+          <p class="tituloD">Facturación</p>
+          <p>Nombre: <strong class="negrita">Alfredo Muñoz</strong></p>
+          <p>DNI o CUIT: <strong class="negrita">#####</strong></p>
+          <p>Email: <strong class="negrita">example@gmail.com</strong></p>
+        </div>
+      </div>
+      <img src="assets/assets/lineCart.svg" class="imgP"/>
+      <div class="dato">
+        <img class="imgD" src="assets/img/condicionesPago.svg"/>
+        <div>
+          <p class="tituloD">Condiciones de compra</p>
+          <p class="check">
+            <input type="checkbox"> 
+            Al pagar aceptas los <a href=""> terminos y condiciones</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="lateral">
+      <app-resume></app-resume>
+      <button class="siguiente">Confirmar compra</button>
+    </div>
+  </div>
+</section>

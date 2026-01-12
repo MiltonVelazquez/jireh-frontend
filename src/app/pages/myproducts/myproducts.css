@@ -1,0 +1,68 @@
+.header {
+  display: flex;
+  align-items: center;
+}
+
+.linea {
+  width: 100%;
+}
+
+.titulo {
+  font-size: 1.25rem;
+  color: #8A50AD;
+  font-weight: 900;
+  padding-left: 0.300rem;
+}
+
+.principal {
+  display: flex;
+  width: 100%;
+}
+
+.lateralDerecho {
+  margin-top: 1.25rem;
+  margin-right: 41px;
+}
+
+.lateralDerecho p {
+  margin: 0;
+}
+
+.producto{
+  background-color: #F0F0F0;
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem;
+  border-radius: 1rem;
+  margin-top: 0.5rem;
+}
+
+.info{
+  display: flex;
+  gap: 0.5rem;
+}
+
+.info div{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h3{
+  margin: 0;
+}
+
+button{
+  background-color: #E58AB9;
+  border: none;
+  font-size: 0.9rem;
+  color: #ffffff;
+  font-weight: 100;
+  border-radius: 1rem;
+  padding: 0.5rem 1.875rem;
+}
+
+button:active{
+  background-color: #d784af;
+  transform: scale(0.98);
+}
